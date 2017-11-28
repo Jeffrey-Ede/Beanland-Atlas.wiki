@@ -1,3 +1,3 @@
 Welcome to the Beanland-Atlas wiki!
 
-Short status updates will regularly be posted here to give insight into what is currently being developed.
+Terse status updates will regularly be posted here under "Developer Notes". They will give some insight into and commentary on the current stage of development.
