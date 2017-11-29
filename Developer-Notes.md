@@ -1,7 +1,7 @@
 29/11/2017
 ***
 
-Diffraction patterns have successfully been aligned by phase correlatimg the product of 1) images' cross correlations with an annuluses and 2) images' cross correlations with a circle. Images are no longer Hanning filtered as it was found that this made phase correlation ineffective for diffraction patterns with spots ath the edge of the image. Phase correlations are pixel perfect and could easily be improved to give sub-pixel accuracy. Fortunately phase correlation is sufficient, avoiding the additional Fourier transforms and window calculations that would be needed to find the sums of squared differences.
+Diffraction patterns have successfully been aligned by phase correlatimg the product of 1) the images' cross correlations with an annuluses and 2) the images' cross correlations with a circle. Images are no longer Hanning filtered as it was found that this made phase correlation ineffective for diffraction patterns with spots ath the edge of the image. Phase correlations are pixel perfect and could easily be improved to give sub-pixel accuracy. Fortunately phase correlation is sufficient, avoiding the additional Fourier transforms and window calculations that would be needed to find the sums of squared differences.
 
 Tomorrow I'm teaching. Nevertheless, I'll endeavor to extract the positions of spots in the aligned images. This will be done on the CPU as the sorting operations needed to find maxima are way faster on the CPU than on the GPU, except for when applied to extremely large data sets (typically more than 10<sup>6</sup> data). Optimistically, I'll also extract the spots from the image stack to create a raw Beanland atlas. I have already written most of the atlas construction code.
 
