@@ -1,3 +1,12 @@
+30/11/2017
+***
+
+Just finished teaching. I am in the process of extracting the spot locations from the aligned images' average values and have written ArrayFire code to do the Fourier analysis. FFTW could also have been used because the Fourier analysis only involves about 10 Fourier transforms. Even though individual FFTW r2c transforms take longer than ArrayFire or clFFT r2c transforms, FFTW plans take less time to bake. ArrayFire was used mainly because ArrayFire has already been used to accelerate the priming of images for phase correlation by multiplying their annular and circular cross correlations together. 
+
+There is a small disadvantage to using ArrayFire FFTs though: I found out today that they only work for arrays that have sizes that are powers of 2! clFFT will therefore be used for significant GPU accelerated Fourier analysis in the future. Fortunately, the power of 2 constrain isn't a significant drawback for the current code as the CPU cores are largely inactive during the GPU accelerated Fourier analysis. I can therefore thread the resizing of the next image to be processed through secondary cores while one core coordinates the Fourier analysis by using an OpenMP parallelised sectioning construct.
+
+As a final note, I have written the Fourier analysis that primes images for alignment in a separate function. Unfortunately, I suspect this is preventing the kernels it is implementing from nurturing the ArrayFire abstract syntax tree. I think the ArrayFire memory manager is freeing the cached Fourier analysis kernels as soon as the coordinating CPU core returns from the function as they leave its lexical scope. This is not too big a deal as I can just implement the code inside the main function to make sure the kernels get cached. It's just unfortunate that I have to put the code mid function as this will obscure the flow of the code. I will check to see if there is any c++ construct that I can use to implement this functionally without leaving the outer lexical scope.
+
 29/11/2017
 ***
 
