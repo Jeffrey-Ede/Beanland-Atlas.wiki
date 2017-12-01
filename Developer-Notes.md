@@ -1,4 +1,4 @@
-01/11/2017
+01/12/2017
 ***
 
 The ArrayFire Fourier analysis used to cross correlate the aligned images average values was restructured so that it is all in the same function; not in a separate function outside the main function's lexical scope. Cross correlation maxima very accurately locate the positions of the spots. However, as a safeguard, spot lattice vectors are calculated before finding the outermost spots and are used to guide their location. At the moment, I'm writing code to perform that location. Spot positions will then be inspected for outliers which, in they unlikely event that there are any, will be corrected before using the remaining spot positions to extract spots from the images. 
