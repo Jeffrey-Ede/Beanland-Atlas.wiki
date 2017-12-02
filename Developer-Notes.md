@@ -1,3 +1,10 @@
+02/12/2017
+***
+
+Individual spot k space maps have been extracted! My gosh: that was fiddly. I'm combine them into an atlas in a moment. I will then either start creating a Qt user interface for the project or start writing the aberration correction code, depending on my mood. I've decided: I'll write the aberration correction code first. I have designed a fun algorithm with multiple layers of Fourier transforms of Fourier transforms.
+
+The functions have been namespaced. I'm using `namespace ba` where the `ba` is short for "Beanland atlas". I have also split the functions across multiple headers; however, I fear that I may have been too enthusiastic. I do think that it is important to contain larger portions of the project in separate headers but do not think that putting definitions, static declarations and includes into separate files, like they have been at the moment, makes sense. While it does improve the structure, I think it makes the headers harder to use overall. That aside, namespacing makes the project feel so slick!
+
 01/12/2017
 ***
 
