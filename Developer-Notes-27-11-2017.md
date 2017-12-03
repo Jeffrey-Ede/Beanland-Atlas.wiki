@@ -1,3 +1,12 @@
+03/12/2017
+***
+
+Individual portions of k space surveyed by each of the spots have been combined into an atlas. Results are good; however, I haven't implemented a function to refine the spot lattice vectors yet, meaning that the outermost spots don't get located very accurately. That's a problem as accurate diffuse background removal will be depend on the accuracy of the spot location. A lattice vector refinement algorithm is therefore high on the priorities list.
+
+The Navier-Stokes equations are being used to subtract the diffuse electron background from the images. This is done by masking the positions of the spots and then using the Navier-Stokes equations to infill the the diffuse background in the masked regions. The Navier-Stokes infilled image is then subtracted from the original to remove the background. It is really effective; however, it also incredibly computationally intensive: it takes multiple times as long as the rest of the algorithm combined. That's with OpenMP acceleration. Before release, I will therefore add Fast Marching Method and no background removal options.
+
+Imperitively, I need to implement an aberration correction an cropping algorithm to prepare the altases to be compared against simulations. The main algorithm I need to develop to do this will be based on phase correlating rotated images with themselves to get their rotational symmetry. Mirror symmetry is already found by Fourier transforming a spectrum of Pearson product moment correlation coefficients for various mirror line orientations. However, OpenMP multi-threading has been added ad hot to accelerate the Pearson coefficient's calculations so I need to check the code to make sure that no race conditions have been introduced.
+
 02/12/2017
 ***
 
