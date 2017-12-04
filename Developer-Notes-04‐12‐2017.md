@@ -1,0 +1,6 @@
+04/12/2017
+***
+
+I have added Fast Marching Method and no infilling options in addition to Navier-Stokes infilling method to remove the diffuse electron background. During development I will be working without diffuse background subtraction as it is really slow. Understandably so when you consider the how big the masked Bragg peak regions are: remember that Navier-Stokes have to work all the way from one side of the image to the other, continuing isophotes whilst extapolating from the gradient vectors.
+
+The next step is identifying the atlas symmetry. I have devised and am implementing the following algorithm to quantify the atlas symmetry: Identify the number of spots that are nearest to and equidistant from the brightest spot of the aligned diffraction pattern. Now, look at all the possible combinations of rotation and reflection. Each of these symmetries is quantified by performing the affine transformation, phase correlating the affinely transformed image with its partner and then calculating the Pearson normalised product moment correlation coefficient at the point of highest phase correlation. Pearson's normalised product moment correlation coefficent is independent of the scaling and offset of either of the 2 images being compared. It's my favorite statistic. 
