@@ -5,8 +5,6 @@ I have implemented a Fourier domain sum of squared differences to register symme
 
 To achieve these results, the surveys are convolved with Gaussians to reduce any edge effects arising from one or more of the spots having a much longer exposure than the other spots. However, I am not happy with this: it unnecessarily reduces the high frequency components in the rest of the image. I am therefore considering convolving the survey with a Laplacian of a Gaussian to reveal the edges and then weigthing the sum of the original survey with the Gaussian blurred survey using this. The concern is that a particularly sharp edge would prevent the weighted mean from being effective. I will therefore take the logorithm of the Laplacian of the Gaussian before using it to weight the mean.
 
-I am considereing convolving the image with a Laplacian of a Gaussian 
-
 07/12/2017
 ***
 
