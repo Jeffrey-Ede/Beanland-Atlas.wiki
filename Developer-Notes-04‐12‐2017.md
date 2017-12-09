@@ -3,7 +3,7 @@
 
 I have come to a realisation:
 
-A couple of weeks ago I suggested implementing a Bragg peak de-domification procedure. This atlas reconstruction is necessary because the Beanland atlas is built upon the assumption that spots give overlapping, not domed, windows into k space as they are moved around. Fortunately, this domification is easy to correct: I just have to look at the differences between the overlapping regions of spots. This correction must be made before Navier-Stokes homomorphic warp flow corrections because the domification produces extreme dark field distortions that are not subject to the dark field symmetry.  
+A couple of weeks ago I suggested implementing a Bragg peak de-domification procedure. This is necessary because the Beanland atlas is built upon the assumption that spots give overlapping, not domed, windows into k space as they are moved around. Fortunately, this domification is easy to correct: I just have to look at the differences between the overlapping regions of spots. This correction must be made before Navier-Stokes homomorphic warp flow corrections because the domification produces extreme dark field distortions that are not subject to the dark field symmetry.  
 
 The domification problem could be largely avoided by only using the central portion of the Bragg spots; however, the application of the de-domification goes further than correcting the Beanland atlas. In the absence of distortions, the domification is the same for every Bragg peak. Therefore, any change in the domification gives a direct measure of the change in the distortion of the spot beam. It will be interesting to look at the domifications of each of the different spots on the diffraction patterns to see any variations between spots.
 
