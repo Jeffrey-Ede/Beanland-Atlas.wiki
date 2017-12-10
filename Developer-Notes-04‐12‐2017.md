@@ -1,7 +1,36 @@
+10/12/2017
+***
+
+Following up on yesterday's post, the spot profiles could naively be found by inverse Fourier transforming the square root of the Fourier transform of the convolution made by elementwise multiplying the overlaping portions of the spots between images. The problem is that the spot profiles are scaled by the dark field profile, which is generally different for overlapping spots in different positions. The spot contents therefore need to be rescaled by their hitherto unknown dark field profile before convolution. The following procedure will therefore be implemented:
+
+1. Find a spot with high brightness and high brightness autocorrelation. The brightness profile of this spot will be undistorted or almost undistorded by the dark field. It's normalised profile can therefore be used to approximate the average de-domification metric.
+
+2. Use the de-domified Bragg peaks to construct the Beanland atlas.
+
+3. Decouple the Bragg peaks from the dark field by dividing them by their Beanland atlas profiles. Parts of the convolution of the average dark-field decoupled Bragg peak with itself can then be calculated by elementwise multiplication of overlapping dark-field decoupled regions. The convolution can then be infilled using the Navier-Stokes equations, allowing the average dark field decoupled Bragg profile to be found from the inverse Fourier transform of the positive square root of the Fourier transform of the convolution.
+
+4. Use the resulting de-domification metric to reconstruct the Beanland atlas.
+
+5. Repeat steps 2-4 until the sum of squared differences between de-domification metrics converges to a minimum value.
+
+The average de-domification metric will then have been found and any significant differences between overlapping regions be caused by variations in the Bragg profile. These could be constructed using local deconvolution procedure; however, it is unlikely that there will be enough data. The approach will therefore be to:
+
+6. Homomorphically warp the mean dedomification metric to minimise differences between overlap
+
+7. Use the homomorphically warped de-domification metrics to construct the Bragg profile corrected Beanland atlas!
+
+Of course, this is just a rough outline of the procedure. I will likely be able to refine or simplify it a bit before implementation. The main changes I am considering are 
+
+* Averaging multiple bright, high autocorrelation spots at the start to get a better estimate for the mean Bragg profile.
+
+* I'm not sure how important the convolution based refinement is. If multiple spots give a good enough initial estimate of the Bragg profile, I may be able move straight to homomorphic warps. I don't like depending on a convolution that may have so few pre-infilling data points.
+
+On a side note, I think "de-domification" makes this whole process sound a lot less serious than it should. I'm also concerned that it might sound anti-mosque. Henceforth, the process will therefore be refered to as "Bragg profile correction". 
+
 09/12/2017
 ***
 
-A couple of weeks ago I suggested implementing a Bragg peak de-domification procedure. This is necessary because the Beanland atlas is built upon the assumption that spots give overlapping, not domed, windows into k space as they are moved around. Fortunately, this domification is easy to correct: I just have to look at the differences between the overlapping regions of spots. This correction must be made before Navier-Stokes homomorphic warp flow corrections because the domification produces extreme dark field distortions that are not subject to the dark field symmetry.  
+I have come to a realisation: A couple of weeks ago I suggested implementing a Bragg peak de-domification procedure. This _is_ necessary because the Beanland atlas is built upon the assumption that spots give flat, not domed, overlapping windows into k space as they are moved around. Fortunately, this domification is easy to correct: I just have to look at the differences between the overlapping regions of spots. This correction must be made before Navier-Stokes homomorphic warp flow corrections because the domification produces extreme dark field distortions that are not subject to the dark field symmetry.  
 
 The domification problem could be largely avoided by only using the central portion of the Bragg spots; however, the application of the de-domification goes further than allowing a larger portion of the spot to be used. In the absence of distortions, the domification is the same for every Bragg peak. Therefore, any change in the domification gives a direct measure of the change in the distortion of the spot beam, which asymmetrically distorts the atlas if it is not corrected. It will be interesting to look at the domifications of each of the different spots on the diffraction patterns to see any variations between spots.
 
