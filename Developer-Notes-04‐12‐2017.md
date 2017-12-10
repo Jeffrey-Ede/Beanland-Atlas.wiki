@@ -1,4 +1,4 @@
-10/12/2017#
+10/12/2017
 ***
 
 Following up on yesterday's post, the spot profiles could naively be found by inverse Fourier transforming the square root of the Fourier transform of the convolution made by elementwise multiplying the overlaping portions of the spots between images. The problem is that the spot profiles are scaled by the dark field profile, which is generally different for overlapping spots in different positions. The spot contents therefore need to be rescaled by their hitherto unknown dark field profile before convolution. The following procedure will therefore be implemented:
