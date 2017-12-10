@@ -11,7 +11,7 @@ Following up on yesterday's post, the spot profiles could naively be found by in
 
 4. Use the resulting de-domification metric to reconstruct the Beanland atlas.
 
-5. Repeat steps 2-4 until the sum of squared differences between de-domification metrics converges to a minimum value.
+5. Repeat steps 2-4 until the Pearson product moment correlation coefficient between de-domification metrics converges to a maximum value.
 
 The average de-domification metric will then have been found and any significant differences between overlapping regions be caused by variations in the Bragg profile. These could be constructed using a local convolution; however, it is unlikely that there will be enough data. The approach will therefore be to:
 
