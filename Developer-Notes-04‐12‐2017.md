@@ -1,4 +1,4 @@
-10/12/2017
+10/12/2017#
 ***
 
 Following up on yesterday's post, the spot profiles could naively be found by inverse Fourier transforming the square root of the Fourier transform of the convolution made by elementwise multiplying the overlaping portions of the spots between images. The problem is that the spot profiles are scaled by the dark field profile, which is generally different for overlapping spots in different positions. The spot contents therefore need to be rescaled by their hitherto unknown dark field profile before convolution. The following procedure will therefore be implemented:
@@ -13,7 +13,7 @@ Following up on yesterday's post, the spot profiles could naively be found by in
 
 5. Repeat steps 2-4 until the sum of squared differences between de-domification metrics converges to a minimum value.
 
-The average de-domification metric will then have been found and any significant differences between overlapping regions be caused by variations in the Bragg profile. These could be constructed using local deconvolution procedure; however, it is unlikely that there will be enough data. The approach will therefore be to:
+The average de-domification metric will then have been found and any significant differences between overlapping regions be caused by variations in the Bragg profile. These could be constructed using a local convolution; however, it is unlikely that there will be enough data. The approach will therefore be to:
 
 6. Homomorphically warp the mean dedomification metric to minimise differences between overlap
 
