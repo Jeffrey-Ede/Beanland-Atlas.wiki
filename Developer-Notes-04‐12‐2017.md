@@ -19,7 +19,7 @@ The average de-domification metric will then have been found and any significant
 
 7. Use the homomorphically warped de-domification metrics to construct the Bragg profile corrected Beanland atlas!
 
-Of course, this is just a rough outline of the procedure. I will likely be able to refine or simplify it a bit before implementation. The main changes I am considering are 
+Of course, this is just a rough outline of the procedure. As described, some aspects will not converge. I will have to be refined or simplified a bit before implementation. The main changes I am considering are 
 
 * Averaging multiple bright, high autocorrelation spots at the start to get a better estimate for the mean Bragg profile.
 
