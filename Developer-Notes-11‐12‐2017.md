@@ -1,6 +1,6 @@
 11/12/2017
 ***
-The dark field decoupled Bragg profile extraction algorith has been revised and is currently being implemented. The new algorithm is:
+The dark field decoupled Bragg profile extraction algorithm has been revised and is currently being implemented. The new algorithm is:
 
 1. Extract all the instances of a given spot and align them.
 
