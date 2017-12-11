@@ -1,12 +1,12 @@
 11/12/2017
 ***
-The dark field decoupled Bragg profile extraction has been revised and is currently being implemented. The new algorithm is:
+The dark field decoupled Bragg profile extraction algorith has been revised and is currently being implemented. The new algorithm is:
 
 1. Extract all the instances of a given spot and align them.
 
 2. Average consecutive peaks that are in the same position, then Gaussian blur all peaks to remove unwanted high frequency components.
 
-3. Use the higher intensity components in the aligned channels to infer an initial estimate for the dark field decoupled Bragg profile by constructing the envelope function. The low pass filtering dramatically reduces the probability of outlying high intensities distorting the envelope.
+3. Use the higher intensity components in the aligned channels to infer an initial estimate for the dark field decoupled Bragg profile by constructing an envelope function. The low pass filtering dramatically reduces the probability of outlying high intensities distorting the envelope.
 
 4. Correct Bragg profiles using the estimated dark field decoupled Bragg profile.
 
@@ -22,6 +22,8 @@ The dark field decoupled Bragg profile extraction has been revised and is curren
 
 9. Repeat steps 1 - 9 for all spots.
 
-This afternoon I implemented steps 1 and 2 (untested) and am implementing spot 3. 
+This afternoon I implemented steps 1 and 2 (untested) and am implementing step 3. 
 
-In addition, this morning I spent some time debugging and improving the robustness of the symmetry registration function. It now computes a number of Pearson normalised product moment correlation coefficients around the registration point. I also plan for it to compute a centroid around the registration point to give sub-pixel registration if that is needed in the future. I also spent a couple of hours around lunch time debugging one of my debugging utility functions that displays images. The problem occurs in `create_spot_maps` and, as far as I can tell, is a problem caused by the OpenCV mat data not being wrapped rather than there being something wrong with the utility function. Possibly due to the OpenMP acceleration. In any case, the mat data structures are properly wrapped once they are passed to the calling lexical scope and there are no problems with their data. Consequently, I do not believe there is any real issue.
+In addition, this morning I spent some time debugging and improving the robustness of the symmetry registration function. It now computes a number of Pearson normalised product moment correlation coefficients around the registration point. I also plan for it to compute a centroid around the registration point to give sub-pixel registration if that is needed in the future. 
+
+I also spent a couple of hours around lunch time debugging one of my debugging utility functions that displays images. The problem occurs in `create_spot_maps()` and, as far as I can tell, is a problem caused by the OpenCV mat data not being wrapped rather than there being something wrong with the utility function. Possibly due to the OpenMP acceleration. In any case, the mat data structures are properly wrapped once they are passed to the calling lexical scope and there are no problems with their data. Consequently, I do not believe there is any real issue.
