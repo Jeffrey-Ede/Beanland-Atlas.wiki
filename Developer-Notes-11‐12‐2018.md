@@ -18,7 +18,7 @@ The dark field decoupled Bragg profile extraction algorithm has been revised and
 
 8. Repeat steps 5 - 7 until the overlap differences converge to a minimum value.
 
-9. Apply the final combination of dark field decoupled Bragg profile and individual spot homomorphic warps to construct the spot's Bragg profile corrected contribution to the Beanland atals.
+9. Apply the final combination of dark field decoupled Bragg profile and individual spot homomorphic warps to construct the spot's Bragg profile corrected contribution to the Beanland atlas.
 
 9. Repeat steps 1 - 9 for all spots.
 
