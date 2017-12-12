@@ -9,7 +9,7 @@ The algorith will therefore be revised and simplified again. To do this, conside
 2. Scale the Bragg peak heights so that they are all the same
 3. Scale the Bragg peaks so that their surfaces are flat
 
-The most difficult step is number 3, which, in both the envelope construction and convolution based approaches, I tried to complete alogside steps 1 and 2. However, the problem can be simplified, at least approximately, using the following procedure:
+The most difficult step is number 3, which, in both the envelope construction and convolution based approaches, I tried to complete alongside steps 1 and 2. However, the problem can be simplified, at least approximately, using the following procedure:
 
 1. Extract just the small central region of the spots as this is the flattest
 2. The remaining curvature of the dark field decoupled Bragg profiles will exaggerate the relative angles of spots. However, by considering overlap with multiple neighbouring spots on different sides, this can be corrected for
