@@ -1,7 +1,9 @@
 12/12/2017 - Post 1
 ***
 
-This morning I tested and debugged the code written to perform steps 1 and 2 of the algorithm I posted yesterday. It is now working. I then templated a utility function to print vectors before successfully implementing step 3 of the algorithm. To perform step 3 I took the maximum pixel value at each point in the spot in the hope that there would, due to the varied positioning of the spot, be enough correct high intensity values for the pixel values to construct the dark field decoupled Bragg field envelope function. Unfortunately, there is not enough data and I don't think the extra data required to make this approach effective is realistic: at least 10 times more. Therefore, the approach will be revised and simplified again. To do this, consider that the problem is divided into 3 main parts:
+This morning I tested and debugged the code written to perform steps 1 and 2 of the algorithm I posted yesterday. It is now working. I then templated a utility function to print vectors before successfully implementing step 3 of the algorithm. To perform step 3 I took the maximum pixel value at each point in the spot in the hope that there would, due to the varied positioning of the spot, be enough correct high intensity values for the pixel values to construct the dark field decoupled Bragg field envelope function. Unfortunately, there is not enough data and I don't think the extra data required to make this approach effective is realistic: at least 10 times more.
+
+The algorith will therefore be revised and simplified again. To do this, consider that the problem is divided into 3 main parts:
 
 1. Tilt the Bragg peaks so that they all point in the same direction
 2. Scale the Bragg peak heights so that they are all the same
