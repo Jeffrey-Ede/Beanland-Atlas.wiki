@@ -1,3 +1,22 @@
+12/12/2017 - Post 1
+***
+
+This morning I tested and debugged the code written to perform steps 1 and 2 of the algorithm I posted yesterday. It is now working. I then templated a utility function to print vectors before successfully implementing step 3 of the algorithm. To perform step 3 I took the maximum pixel value at each point in the spot in the hope that there would, due to the varied positioning of the spot, be enough correct high intensity values for the pixel values to construct the dark field decoupled Bragg field envelope function. Unfortunately, there is not enough data and I don't think the extra data required to make this approach effective is realistic: at least 10 times more. Therefore, the approach will be revised and simplified again. To do this, consider that the problem is divided into 3 main parts:
+
+1. Tilt the Bragg peaks so that they all point in the same direction
+2. Scale the Bragg peak heights so that they are all the same
+3. Scale the Bragg peaks so that their surfaces are flat
+
+The most difficult step is number 3, which, in both the envelope construction and convolution based approaches, I tried to complete with steps 1 and 2. However, the problem can be simplified, at least approximately, using the following procedure:
+
+1. Extract just the small central region of the spots as this is the flattest
+2. The remaining curvature of the dark field decoupled Bragg profiles will exaggerate the relative angles of spots. However, by considering overlap with multiple neighbouring spots on different sides, this can be corrected for
+3. Calculate relative tilts by maximising Pearson's normalised product moment correlation coefficient, then scale data to minimise the sum of differences between overlapping regions
+4. Calculate the inverse Fourier transfom of the positive square root of the Fourier transform of the convolution made by multiplying together the overlapping regions of the full-sized spots once they have been decoupled from the dark field. Dark field decoupling can now be performed explicitely via division by the small spot Beanland atlas as angular and scaling effects have largely been removed.
+5. Repeat the procedure, now scaling the small spots by their slight curvature at the start, until convergence.
+
+This procedure does have a limitation: it depends on there being overlap between the small inner regions of the spots. However, I don't think this is that big a deal. This data is aquired naturally when the spots are being moved as long as the camera is operating at a reasonable frame rate. If the spot jerks too suddenly and there is no overlap with the small inner regions of a spot, it's correction parameters can be corrected using knowlege of the spot time series. However, it can be assumed that the spot correction parameters are varying smoothly as the spots are moved. Thus, the know correction parameters of adjacent spots in the time series can be used to fill in the overlapless spot's.
+
 11/12/2017
 ***
 The dark field decoupled Bragg profile extraction algorithm has been revised and is currently being implemented. The new algorithm is:
