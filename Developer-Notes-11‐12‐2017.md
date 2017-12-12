@@ -1,3 +1,10 @@
+12/12/2017 - Post 2
+***
+
+The rest of the afternoon was spent adding error correction to the spot finding routine and implementing functionality that locates the outer spots. These will be used to calculate the radius of curvature the Ewald sphere so that homographic perspective warps can be applied to align the Bragg peaks during the dark field decoupling. I have also added some Rodrigues vector utility to ease the homographic warping. I have prototyped the Ewald sphere radius calculating function `ba::ewald_radius()` and will start adding functionality tomorrow. Additionally, I have added a preprocessing routine that converts the input image stack type to 32-bit floating point, regardless of it's original type, and changed pointer types accordingly. Unfortunately, this does come at the price of increasing peak memory usage by almost 20%, from roughtly 620 MB to 720 MB for 1128 images. However, I think it's worth it as 32 bit should be enough to hold any input image and I was already converting to 32 bit for most of the calculations.
+
+Expanding on my earlier comment about cutting down ripples before calculating elements of the dark field decoupling convolution, this technique may allow for the use of larger portions of spots. The main problem with using larger portions of spots is that their dark field decoupled radii of curvature decrease at their edges, making the homographic perspective warping correction more difficult. Howevever, as already discussed, it may be possible to correct the tilting errors this introduces by considering overlap with neighbouring spots. In that case, the above-Gaussian cut down may allow large portions of spots to be used for the full decoupling calculation. It's possible that this will be worth doing, even if there is considerable overlap between smaller regions of the spots, as it will mean more pixels will be used for the alignment calculations.
+
 12/12/2017 - Post 1
 ***
 
