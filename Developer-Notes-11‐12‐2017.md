@@ -1,3 +1,12 @@
+13/12/2017 - Post 1
+***
+
+Upon waking early this morning, I have considered the Ewald sphere and homographic perspective warping. I have come to the conclusion that they are they are not necessary and that the original version of the then-called "de-doming" procedure I proposed a couple of weeks ago is correct. Intuitively, the Bragg intensities are directly proportional to the cosine of the angle between the normal to the Ewald sphere surface and the normal to the sample surface. This means that tilting of the Ewald sphere can be corrected for by direct scaling of the Bragg peak intensity values, as proposed originally.
+
+Moving on, I have noted that my supervisor seems enthusiastic about the Ewald sphere. He suggested that it could be calculated from it's shifting effect on Bragg peak positions. However, that seems tedious and error prone. It makes more sense to me to deduce it from it's effect on peak intensities. Normally this would not be possible as different peaks are affected by different portions of the dark field, which is off-center. However, it occurs to me that the Beanland atlas can be used to decouple the peaks from the dark field so that their relative brightnesses can be used to construct an ultra-high resolution Ewald sphere, if that's a thing. 
+
+Asidedly, I think it's incredible that electron microscopists have a special name for this sphere: wouldn't it be more sensible to refer to it as an inverse square law like everyone else? Now, to return to sleep...
+
 12/12/2017 - Post 2
 ***
 
