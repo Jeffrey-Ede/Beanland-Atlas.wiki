@@ -1,8 +1,3 @@
-13/12/2017 - Post 1
-***
-
-Upon waking early this morning, I have considered the homographic perspective warping. I have come to the conclusion that it is not necessary and that the original version of the then-called "de-doming" procedure I proposed a couple of weeks ago is correct. Intuitively, the dark field decoupled Bragg intensities are directly proportional to the cosine of the angle between the incoming beam and the normal to the sample surface. This means that tilting of the beam can be corrected for by direct scaling of the Bragg peak intensity values, as proposed originally.
-
 12/12/2017 - Post 2
 ***
 
