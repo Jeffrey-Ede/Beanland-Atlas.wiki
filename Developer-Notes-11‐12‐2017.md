@@ -1,7 +1,26 @@
+13/12/2017
+***
+
+Most of the day was spent refining the spot position extraction algorithm. Highlights included:
+
+* Removing spots that don't lie on the lattice created by an initial estimate of the lattice vectors
+* Least squares fitting lattice vectors to the remaining spots
+* Estimating the position of the remaining spots using the refined lattice vectors
+
+I know, it's riveting stuff. Anyway, once I finished refining the spot positions, I moved on to homographic perspective warps! I have simplified the algorithm further, realising that:
+
+* The ratio of the intensities of overlapping portions of spots is proportional to the cosine of their angular separation on the Ewald sphere (Note: confirm with Dr Beanland that the sphere I'm talking about is the Ewald sphere and not some other sphere)
+* I can use the full size of the overlapping spots to calculate their relative positions on the Ewald sphere. I only need to crop them when decoupling the Bragg peaks from the dark field. This is a huge improvement: being able to only move the spots slowly during data aquisition so that they have small separations would have been an awkward constraint
+* I don't need to perform the convolutions. I can now simply take the mean of the perspective warped spots' dark field decoupled profiles when iteratively improving them.
+
+Unfortunately, homographic perspective warping functions that I can find online only geometrically warp images, interpolating the warped images intensity values from the pre-warp image's. They do not correct the intensity values. I have therefore started writing my own homographic perspective warping functions that will rescale instensity values as spots are warped to new positions on the Ewald sphere. Since I have only just started working on the homography, I might be able to make some further simplifications and will therefore not post the full, simplified algorithm online until tomorrow when I have had a chance to review it.
+
+On a defining note, the purpose of the homographic perspective warps is to align and scale Bragg peaks so that their contributions to the Beanland atlas are no longer incommensurate. For clarity, this entire process will henceforth be referred to as "Beanland commensuration". This is distinct from "Bragg profile correction", which just describes scaling spot contributions to the Beanland atlas by their dark field decoupled Bragg profiles and is a part of the commensuration.
+
 12/12/2017 - Post 2
 ***
 
-The rest of the afternoon was spent adding error correction to the spot finding routine and implementing functionality that locates the outer spots. These will be used to calculate the radius of curvature the Ewald sphere so that homographic perspective warps can be applied to align the Bragg peaks during the dark field decoupling. I have also added some Rodrigues vector utility to ease the homographic warping. I have prototyped the Ewald sphere radius calculating function `ba::ewald_radius()` and will start adding functionality tomorrow. Additionally, I have added a preprocessing routine that converts the input image stack type to 32-bit floating point, regardless of it's original type, and changed pointer types accordingly. Unfortunately, this does come at the price of increasing peak memory usage by almost 20%, from roughtly 620 MB to 720 MB for 1128 images. However, I think it's worth it as 32 bit should be enough to hold any input image and I was already converting to 32 bit for most of the calculations.
+The rest of the afternoon was spent adding error correction to the spot finding routine and implementing functionality that locates the outer spots. These will be used to calculate the radius of the Ewald sphere so that homographic perspective warps can be applied to align the Bragg peaks during the dark field decoupling. I have also added some Rodrigues vector utility to ease the homographic warping. I have prototyped the Ewald sphere radius calculating function `ba::ewald_radius()` and will start adding functionality tomorrow. Additionally, I have added a preprocessing routine that converts the input image stack type to 32-bit floating point, regardless of it's original type, and changed pointer types accordingly. Unfortunately, this does come at the price of increasing peak memory usage by almost 20%, from roughtly 620 MB to 720 MB for 1128 images. However, I think it's worth it as 32 bit should be enough to hold any input image and I was already converting to 32 bit for most of the calculations.
 
 Expanding on my earlier comment about cutting down ripples before calculating elements of the dark field decoupling convolution, this technique may allow for the use of larger portions of spots. The main problem with using larger portions of spots is that their dark field decoupled radii of curvature decrease at their edges, making the homographic perspective warping correction more difficult. Howevever, as already discussed, it may be possible to correct the tilting errors this introduces by considering overlap with neighbouring spots. In that case, the above-Gaussian cut down may allow large portions of spots to be used for the full decoupling calculation. It's possible that this will be worth doing, even if there is considerable overlap between smaller regions of the spots, as it will mean more pixels will be used for the alignment calculations.
 
