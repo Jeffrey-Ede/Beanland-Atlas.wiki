@@ -1,3 +1,30 @@
+14/12/2017
+***
+
+This morning I wrote a post-processing function that identifies any gaps in the Beanland atlas after it's creation so that they can be infilled before it is fed to the simulation. The rest of the day was spent preparing homographic perspective warp utility functions. The commensuration algorithm is now:
+
+1. Calculate differences between any pairs of spots with significant overlap. Statistical analysis will be done to find the maximum permissable distance between spots that constitutes significant overlap.
+
+2. Use the differences between the overlapping regions of the spots to estimate their angular separation. The idea is to estimate the orientation of the spot's planes using the shape of the difference spectrum and to use the shape of the Gaussian blurred autocorrelation of the differences to calculate their separation. I'm working on this now.
+
+3. Homographically warp the spots into alignment, scaling intensities using the proportions of the beam the regions of the spot are exposed to in the old and new perspective.
+
+4. Homomorphically correct the stigmatism and any other distorting effects.
+
+5. Use all the relative homographies and homomorphisms to calculate the homographic perspective warps and homomorphisms that need to be applied to align the Bragg peaks with the perpendicular to the plane.
+ 
+6. Create a Beanland atlas where the pixels values are decided by the nearest spot to each position.
+
+7. Divide the homographically and homomorphically corrected Bragg peaks by their corresponding "smallest spot" Beanland atlas values to decouple them from the dark field.
+
+8. Use differences of Gaussians identify and ripples in the dark-field decoupled Bragg peaks caused by the not-yet-corrected contribution of the dark field decoupled Bragg peak profiles to the smallest spot Beanland atlas. Remove ripples rising above; not below, images created by moving Gaussian blurring filters outwards; not through, the centre of the spot. 
+
+8. Average the homographically and homomorphically corrected, dark field decoupled Bragg peaks to estimate the dark field decoupled Bragg profile.
+
+9. Itereratively reconstruct the smallest spot Beanland atlas, now imbuing its construction with knowledge of the dark field decoupled Bragg profile to improve to improve the estimate of the dark field decoupled Bragg profile.
+
+10. Register the atlas symmetry and use this to apply homomorphically correct the remaining global distortions.
+
 13/12/2017
 ***
 
