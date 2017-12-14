@@ -17,11 +17,11 @@ This morning I wrote a post-processing function that identifies any gaps in the 
 
 7. Divide the homographically and homomorphically corrected Bragg peaks by their corresponding "smallest spot" Beanland atlas values to decouple them from the dark field.
 
-8. Use differences of Gaussians identify and ripples in the dark-field decoupled Bragg peaks caused by the not-yet-corrected contribution of the dark field decoupled Bragg peak profiles to the smallest spot Beanland atlas. Remove ripples rising above; not below, images created by moving Gaussian blurring filters outwards; not through, the centre of the spot. 
+8. Use differences of Gaussians identify ripples in the dark-field decoupled Bragg peaks caused by the not-yet-corrected contribution of the dark field decoupled Bragg peak profiles to the smallest spot Beanland atlas. Remove ripples rising above; not below, images created by moving Gaussian blurring filters outwards from; not through, the centre of the spots. 
 
 8. Average the homographically and homomorphically corrected, dark field decoupled Bragg peaks to estimate the dark field decoupled Bragg profile.
 
-9. Itereratively reconstruct the smallest spot Beanland atlas, now imbuing its construction with knowledge of the dark field decoupled Bragg profile to improve to improve the estimate of the dark field decoupled Bragg profile.
+9. Itereratively reconstruct the smallest spot Beanland atlas, now imbuing its construction with knowledge of the dark field decoupled Bragg profile to improve the estimate of the dark field decoupled Bragg profile.
 
 10. Register the atlas symmetry and use this to homomorphically correct the remaining global distortions.
 
