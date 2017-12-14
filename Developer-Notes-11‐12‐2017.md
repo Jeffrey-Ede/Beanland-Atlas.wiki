@@ -23,7 +23,7 @@ This morning I wrote a post-processing function that identifies any gaps in the 
 
 9. Itereratively reconstruct the smallest spot Beanland atlas, now imbuing its construction with knowledge of the dark field decoupled Bragg profile to improve to improve the estimate of the dark field decoupled Bragg profile.
 
-10. Register the atlas symmetry and use this to apply homomorphically correct the remaining global distortions.
+10. Register the atlas symmetry and use this to homomorphically correct the remaining global distortions.
 
 13/12/2017
 ***
