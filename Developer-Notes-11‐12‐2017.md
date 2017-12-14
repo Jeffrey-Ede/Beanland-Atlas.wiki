@@ -1,7 +1,7 @@
 14/12/2017
 ***
 
-This morning I wrote a post-processing function that identifies any gaps in the Beanland atlas after it's creation so that they can be infilled before it is fed to the simulation. The rest of the day was spent preparing homographic perspective warp utility functions. The commensuration algorithm is now:
+This morning I wrote a post-processing function that identifies any gaps in the Beanland atlas after it's creation so that they can be infilled before it is fed to the simulation. The rest of the day was spent preparing homographic perspective warping utility functions. The commensuration algorithm is now:
 
 1. Calculate differences between any pairs of spots with significant overlap. Statistical analysis will be done to find the maximum permissable distance between spots that constitutes significant overlap.
 
