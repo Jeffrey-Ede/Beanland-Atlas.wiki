@@ -1,3 +1,12 @@
+15/12/2017
+***
+
+My supervisor has instructed me to switch back to correcting global atlas distortions using its symmetry as these corrections will make it easier for him to feed data into his simulations. I have therefore spend most of the day tidying up and documenting the dark field decoupling functions so that I can smoothly transition back to working on them once I have finished the symmetry-based distortion corrections. Dr Beanland now acknowledges the dark-field decoupled Bragg profile induced distortions and the need to correct them. Standard aberrations; such as coma, will also need to be corrected.
+
+I spent the rest of the day working on the symmetry quantification functions `ba::get_mirror_between_sym()`, `ba::get_rotational_between_sym()` and `ba::get_rotational_in_sym()`. These now all work. I'm now working on the local mirror rotational symmetry quatification function `ba::get_mir_rot_in_sym()`. This function is a bit different from the other 3, which utilise Fourier domain sums of squared difference for symmetry registration, as it relies on knowlege of a mirror line to perform the reflection in and will therefore be executed after the other symmetry quantification functions.
+
+As a note, I may be able to substantially improve some of the symmetry and other registration procedures using SURF, ORB or other feature-based detection algorithms. These can be applied independently of the images' relative homography and are an interesting alternative to Fourier analysis. I didn't seriously consider them before as the don't give quantitive results like Fourier analysis; however, their homography independence is impressive. They will therefore be considered as a potential optimisation in the future. 
+
 14/12/2017
 ***
 
