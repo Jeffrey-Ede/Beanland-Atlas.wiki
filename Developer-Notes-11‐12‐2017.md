@@ -1,3 +1,8 @@
+16/12/2017
+***
+
+Most of the day was spent sleeping. Nevertheless, I have continued adding some functionality to the symmetry classification functions. Of particular note is the combination of `ba::atlas_sym_4()` and `ba::atlas_sym_6()` into the single function `ba::atlas_sym_4_or_6()` due to the similarity of the possible symmetries. The next step will be to heuristicise the symmetry registration using estimated symmetry axes so that it is more more robust. This will be achieved by registering the symmetry of the central spot and combining this with knowledge of the spot positions on the aligned diffraction pattern tomorrow.
+
 15/12/2017
 ***
 
