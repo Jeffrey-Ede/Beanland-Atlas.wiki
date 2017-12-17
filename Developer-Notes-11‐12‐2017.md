@@ -1,3 +1,8 @@
+17/12/2017
+***
+
+Today I finished adapting Christoph Dalitz's gradient-based symmetry detection algorithm so that it works on Windows and is functionalised (can be involked by function call). I have also namespaced the code, added default arguments to the functional prototype and added detailed comments to the main portions of the code I adjusted. I then added additional header definitions so that I could compile a static dll (.lib and .dll). The adapted solution has been uploaded to GitHub in a separate directory to the main project. Unfortunately, the algorithm is outrageously slow; almost impressively so, and I will therefore not be using it to register the symmetry of the central spot. Instead, I have started writing a simpler registration algorithm that uses rotational symmetry.
+
 16/12/2017
 ***
 
