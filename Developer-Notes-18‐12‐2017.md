@@ -1,3 +1,12 @@
+20/12/2017
+***
+
+NOTE: In my developer notes, I refer to the dark patterns in diffraction pattern spots as a "dark field". Since this term also has another meaning, I will henceforth by referring to these patterns using the more common expression "dynamical diffraction effects".
+
+Today I developed and tested the gradient-based symmetry detection method I proposed yesterday. It does accurately detect the symmetry point; however, this is obscured by symmetry detections made near the edges of the image as there are fewer features to base the registration on. Unfortunately, it is not possible to just ignore the edge regions as the symmetry center may lie close to the egdes. It can therefore only be thresholded to reduce the possible symmetry center locations by about half, maybe a bit more once the data is commensurated. This is an improvement; however, because it does not constrain the edge pixels where the sum of squared differences method is most likely to produce a false positive, it isn't very valuable. Consequently, I will only implementing it for radial outwards internal mirror symmetry and internal rotational symmetry where shifts in the symmetry center are especially large. 
+
+Fortunately, a more direct way to detect the outer spot symmetry centers has occured to me. I expect the outer dynamical diffraction effect symmetry centers to be the brightest region in the pattern. Therefore, if I pass a circular averaging filter accross the image, the highest average will correspond to the position of the symmetry center. The difficulty lies in determining the averaging filter size as it must be at least at least a couple of times the feature size. Fortunately, I have already written code that sum the components of 2D Fourier transforms in quadrature to produce 1D spectrums that I can extract the average feature size from the weighted centroids of.
+
 19/12/2017
 ***
 
