@@ -1,7 +1,7 @@
 22/12/2017
 ***
 
-Today I implemented template matching using Pearson's product moment correlation coefficent *(unnormalised) between 2 images of the same size in the Fourier domain. I'm now partitioning atlas_construction.h into separate headers for each source file to decrease compilation time.
+Today I implemented template matching using Pearson's product moment correlation coefficent (unnormalised) between 2 images of the same size in the Fourier domain. I'm now partitioning atlas_construction.h into separate headers for each source file to decrease compilation time.
 
 21/12/2017
 ***
