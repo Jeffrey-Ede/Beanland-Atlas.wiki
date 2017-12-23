@@ -1,7 +1,7 @@
 23/12/2017
 ***
 
-Today I restructured the headers by splitting `atlas_construction.h` into separate headers for each C++ file, decreasing compile times considerably.
+Today I restructured the headers by splitting `atlas_construction.h` into separate headers for each C++ file, decreasing compile times considerably. The separate headers are all included in `beanland_atlas.h` so that the end user will be able to access all the functions using a single header.
 
 It's Christmas so I can't go into the university to work for the next couple of days. I will therefore just be casually augmenting or enhancing existing code. Nevertheless, I will continue posting brief desriptions of what I do each day.
 
