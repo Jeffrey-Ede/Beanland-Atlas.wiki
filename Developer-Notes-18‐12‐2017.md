@@ -1,3 +1,10 @@
+23/12/2017
+***
+
+Today I restructured the headers by splitting `atlas_construction.h` into separate headers for each C++ file, decreasing compile times considerably.
+
+It's Christmas so I can't go into the university to work for the next couple of days. I will therefore just be casually augmenting or enhancing existing code. Nevertheless, I will continue posting brief desriptions of what I do each day.
+
 22/12/2017
 ***
 
