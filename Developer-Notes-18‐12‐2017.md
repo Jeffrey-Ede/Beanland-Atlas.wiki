@@ -1,3 +1,8 @@
+24/12/2017
+***
+
+As mentioned in my previous post, I'm just casually coding today and over the next 2 days due to Christmas. Today I fiddled with `ba::fourier_pearson_corr()`, trying to get it working. Hopefully, it and the other functions prototyped in `template_matching.h` will be operational before I go to sleep.
+
 23/12/2017
 ***
 
