@@ -12,7 +12,7 @@ Noteworthily, the homomorphic warps needed to commensurate disks within surveys 
 
 3. One of the reasons that spots cannot be commensurated by simple averaging is that this would introduce edge effects at the boundaries of overlapping spots. One of my first ideas to correct this, which I quickly dismissed as it should be unnecessary after the full commensuration algorithm, was to use Poisson's heat flow equation to blend overlapping spots smoothly. However, I think there may be more merit to this idea than first supposed: even after the full commensuration algorithm there will likely be some small discrepancies so Poisson's equation could be applied as a final step.
 
-4. It was not initially my intention to explicitely correct aberrations as they would largely be implicitely corrected by virtue of their inclusion in the dynamical diffraction effect decoupled Bragg profiles during commensuration. However, it may be noted that aberrations will produce obvious warps in otherwise smooth dynamical diffraction effect decoupled Bragg profiles and it should be possible to use this to correct them.
+4. It was not initially my intention to explicitly correct aberrations as they will be implicitely corrected, to some extent, by virtue of their inclusion in the dynamical diffraction effect decoupled Bragg profiles during commensuration. However, it is noted that aberrations will produce obvious warps in otherwise smooth dynamical diffraction effect decoupled Bragg profiles so it should be possible to use this to correct them.
 
 25/12/2017
 ***
