@@ -1,4 +1,9 @@
-26/12/2107
+27/12/2017
+***
+
+This morning I finished getting the symmetry quantification fuctions for both symmetry between and in surveys, including the bright field, operational. The rest of the day was spent reading.
+
+26/12/2017
 ***
 
 ### Reflections
