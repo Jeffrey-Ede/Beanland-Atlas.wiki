@@ -1,3 +1,8 @@
+28/12/2017
+***
+
+I spent most of today in bed with a high temperature. Neverthless, now that I have finished the untestable-before-commensuration symmetry quantification, the next step is to use the atlas symmetry to determine the homomorphic warps needed to correct distortions. This process was the initial motiviation for the commensuration and is dependent on and very sensitive to it. Consequently, it will also impossible to properly test this code until the data is commensurated. Nevertheless, in deference to my supervisor's instruction to complete this before the commensuration, I will endeavor to start these distortion corrections tomorrow. This is difficult as the details of the distortion correction warps are dependent on the commensuration and I have therefore spent most of today thinking about this. 
+
 27/12/2017
 ***
 
