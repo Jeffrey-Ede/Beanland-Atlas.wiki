@@ -1,3 +1,8 @@
+30/12/2017
+***
+
+Today I considered 12 different ellipse fitting algorithms and modifications I can make to them. Surprisingly, the 4 ellipse-specific algorithms I considered are apallingly unreliable: they tend to produce ellipses that are either way too small or a bit too large. Consequently, I am going to fit to a conic equation. I think the best algorithm is either FNS with the hyper-accurate correction or hyper-renormalisation. However, these algorithms implicitely assume Gaussian errors with a mean of zero, whereas it is important that I weight contributions by Scharr filtrate amplitudes. I have therefore started implementing a weighted non-linear least-squares to fit an overconstrained system of conic equations. To improve robustness the data will be fit twice, where the second fit is performed only using pixels whose squared distances from the first ellipse are smaller than the weighted median squared distance.
+
 29/12/2017
 ***
 
