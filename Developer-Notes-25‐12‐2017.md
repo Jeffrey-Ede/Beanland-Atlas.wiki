@@ -1,3 +1,8 @@
+31/12/2017
+***
+
+I didn't do much today: I spent the day in bed. Nevertheless, I finished writing the hyper-normalisation conic fitting algorithm I started yesterday (untested). I'm about to write to write a utility function that extracts 4 extreme points on the ellipse from the conic equation so that they can be used to calculate homography. The next step will then be to implement the weighted median sum of squared difference utility function so that outliers can be removed from the hyper-renormalisation.
+
 30/12/2017
 ***
 
