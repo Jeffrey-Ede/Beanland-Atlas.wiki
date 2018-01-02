@@ -1,3 +1,16 @@
+02/01/2018
+***
+
+I took the day off to relax. At least, inasmuch as I was able to stop thinking about the tilted ellipsoid reconstruction. I have concluded that implicit reconstruction is possible and that it is trivialised by breaking the reconstruction up into steps:
+
+1. Use symmetry to calculate the affine transform needed to circularise the central spot. This should be near identity as this is already attempted experimentally by stigmatising the beam. This will sphericalise the ellipsoid. 
+
+2. It is known that a sphere can be projected onto a cylindrical surface: this is the trick used in traditional atlas construction. In the small detector limit, the cylinderical surface is approximately flat and the previous affine transform has positioned the central spot center on the equator. The whole image can therefore be transformed to the normal perspective by shrinking a square centred on the central spot to a smaller square. The ratio of the larger square to the smaller square can be found from the eccentricities of the ellipses.
+
+3. Rescale all the images so that the spots are the same size.
+
+It is notated that outside the small detector limit, the cylindrical surface can no longer be approximated to be flat. This can be corrected for by calculating the radius of the sphere from the spot separations and therefore from the centers of the ellipses. Once the radius of the sphere is known, the curvature of the cylindrical surface can be calculated and compensated for.
+
 01/01/2018
 ***
 
