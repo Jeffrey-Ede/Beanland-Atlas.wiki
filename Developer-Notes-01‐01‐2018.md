@@ -1,3 +1,8 @@
+03/01/2018
+***
+
+This morning I wrote a utility function that finds the direction of elongations using the inverse square law. The rest of the day has so far being spent thinking about whether the stereographic transform is necessary. It is not clear whether or not it is necessary to accurately compare the separate surveys. Intuitively, I think it is: for instance, I would be surprised if the radial outwards symmetries held in the presence of significant curvature. As I'm unsure I'm going to move onto condenser lens and possibly aberration corrections, then come back to this once I've checked the relevant equations.
+
 02/01/2018
 ***
 
@@ -5,7 +10,7 @@ I took the day off to relax. At least, inasmuch as I was able to stop thinking a
 
 1. Use symmetry to calculate the affine transform needed to circularise the central spot. This should be near identity as this is already attempted experimentally by stigmatising the beams. This will sphericalise the ellipsoid. 
 
-2. It is known that a sphere can be projected onto a cylindrical surface: this is the trick used in traditional atlas construction. In the small detector limit, the cylinderical surface is approximately flat and the previous affine transform has positioned the central spot center on the equator. The whole image can therefore be transformed to the normal perspective by shrinking a rectangle centred on the central spot to a smaller rectangle. The ratios of the larger rectangle to the smaller rectangle's can be found from the eccentricities of the ellipses.
+2. It is known that a sphere can be projected onto a cylindrical surface: this is the trick used in traditional atlas construction. In the small detector limit, the cylinderical surface is approximately flat and the previous affine transform has positioned the central spot center on the equator. The whole image can therefore be transformed to the normal perspective by stereographic transform.
 
 3. Rescale all the images so that the spots are the appropriate sizes.
 
