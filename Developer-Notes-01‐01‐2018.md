@@ -1,3 +1,8 @@
+04/01/2018
+***
+
+This morning and early afternoon were spent reading; considering the best way to determing the condenser lens profile. The profile will be found from the ratio of overlapping spot intensities. It must be symmetric about its center, monotonically decrease with radius and have a gradient that monotonically decreases with gradient. To fulfill these criteria I have decided to fit a constrained cubic Bezier curve. However, constrained non-linear regression is time-consuming in C++ without introducing esoteric external dependencies: libraries like Eigen require at least some step by step input. Consequently, I have decided to write the regression in Matlab, then tranfer it to C++. I've extracted the data needed to perform the regression and am working on this now.
+
 03/01/2018
 ***
 
