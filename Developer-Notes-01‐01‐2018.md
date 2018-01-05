@@ -1,3 +1,8 @@
+05/01/2018
+***
+
+I have devised a method to construct monotonically decreasing Bezier curves by coupling their explicit parametric x and y equations to constrain the relative positions of their control points. Additional bounding constraints are then imposed using a trust region algorithm. I have implemented Matlab functions that takes ratios of the parametric y equations and uses them to construct the overconstrained system of simultaneous equations needed to construct the condenser lens profile. It is now just a matter of converting the Matlab code into c++ functionality.
+
 04/01/2018
 ***
 
