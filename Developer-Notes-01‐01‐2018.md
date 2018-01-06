@@ -1,3 +1,8 @@
+06/01/2018
+***
+
+I have tested most of the c++ cubic Bezier profiling code. There is still an indexing error that I have to correct; however, other than that, everthing seems to be working.
+
 05/01/2018
 ***
 
