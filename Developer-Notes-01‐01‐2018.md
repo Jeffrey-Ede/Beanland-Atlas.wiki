@@ -1,3 +1,8 @@
+07/01/2018
+***
+
+I have continued making minor corrections to the cubic Bezier profiling code. There are no longer any indexing errors; however, some of the intensity ratios seem a bit off so I am still testing the code. 
+
 06/01/2018
 ***
 
