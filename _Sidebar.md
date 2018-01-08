@@ -1,4 +1,5 @@
 1. [Home](https://github.com/Jeffrey-Ede/Beanland-Atlas/wiki)
++ [Developer Notes 08‐01‐2018](https://github.com/Jeffrey-Ede/Beanland-Atlas/wiki/Developer-Notes-08%E2%80%9001%E2%80%902018)
 + [Developer Notes 01‐01‐2018](https://github.com/Jeffrey-Ede/Beanland-Atlas/wiki/Developer-Notes-01%E2%80%9001%E2%80%902018)
 + [Developer Notes 25‐12‐2017](https://github.com/Jeffrey-Ede/Beanland-Atlas/wiki/Developer-Notes-25%E2%80%9012%E2%80%902017)
 + [Developer Notes 18‐12‐2017](https://github.com/Jeffrey-Ede/Beanland-Atlas/wiki/Developer-Notes-18%E2%80%9012%E2%80%902017)
