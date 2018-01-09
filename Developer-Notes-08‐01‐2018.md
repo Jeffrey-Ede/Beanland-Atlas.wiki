@@ -1,7 +1,7 @@
 09/10/2018
 ***
 
-This morning I finished implementing the C++ operated MATLAB engine functionality that fits the cubic Bezier profile. The afternoon was then spent reading about aberrations.
+This morning I finished implementing the C++ operated MATLAB engine functionality that fits the cubic Bezier profile. The afternoon was then spent reading about aberrations. Tomorrow I intend to start write a MATLAB script to perform the weighted hyper-renormalisation needed to fit the ellipses.
 
 08/01/2018
 ***
