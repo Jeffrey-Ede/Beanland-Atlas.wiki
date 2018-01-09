@@ -1,3 +1,8 @@
+09/10/2018
+***
+
+This morning I finished implementing the C++ operated MATLAB engine functionality that fits the cubic Bezier profile. The afternoon was then spent reading about aberrations.
+
 08/01/2018
 ***
 
