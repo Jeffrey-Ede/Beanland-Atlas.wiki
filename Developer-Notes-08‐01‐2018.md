@@ -1,4 +1,17 @@
-10/01/2018
+10/01/2018 - 2nd post
+***
+
+This morning was spent transferring the conic section weighted hyper-renormalisation code from C++ to MATLAB (untested). I hope to use the high-accuracy ellipses to remove the stereographic asymmetry from the dynamic diffraction effect decoupled Bragg profiles: if the stereographic asymmetry is not corrected, it flattens the monotonically decreasing Bezier surfaces that I'm fitting to them. In the afternoon I moved on to implementing blurriness quantification functionality that can be used for aberration correction. Following up on today's earlier post, the blurriness quantification I've implemented is:
+
+1. Calculate the image's Scharr filtrate
+
+2. USe k-means clustering with k = 2 to identify the higher Scharr filtrate values
+
+3. Perform morphological operations to remove stray pixels and to slightly increase the area around the selected values. At this moment, this means performing 1 erosion follwed by 2 dilations.
+
+4. Calculate the variance of the Laplacian at the positions marked on the Scharr filtrate. This selection is performed because aberration corrections may otherwise be encouraged to introduce Laplacian variance increasing gradiation to smooth areas of the image.
+
+10/01/2018 - 1st post
 ***
 
 A procedure to correct aberrions is noted to roughly be:
