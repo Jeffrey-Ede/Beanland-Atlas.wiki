@@ -5,7 +5,7 @@ This morning was spent transferring the conic section weighted hyper-renormalisa
 
 1. Calculate the image's Scharr filtrate
 
-2. USe k-means clustering with k = 2 to identify the higher Scharr filtrate values
+2. Use k-means clustering with k = 2 to identify the higher Scharr filtrate values
 
 3. Perform morphological operations to remove stray pixels and to slightly increase the area around the selected values. At this moment, this means performing 1 erosion follwed by 2 dilations.
 
