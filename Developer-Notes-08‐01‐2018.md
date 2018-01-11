@@ -1,3 +1,8 @@
+11/01/2018
+***
+
+This morning was spent considering the system of equations needed to correct distortions. The rest of the day was spent thinking about the best way to construct D-LACBED patterns without an objective lens so that superconductors can be studied.
+
 10/01/2018 - 2nd post
 ***
 
