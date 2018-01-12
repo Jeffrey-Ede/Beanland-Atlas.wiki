@@ -1,3 +1,16 @@
+12/01/2018
+***
+
+All the ellipse fitting functionality has now been implemented (untested). It is performed via two weighted hyper-renormalisations in the following procedure:
+
+1. Calculate the magnitude of the image's Scharr filtrate and identify the rough location of the ellipse
+
+2. Use unweighted k = 2 k-means clustering to identify the the high Scharr filtrate values in the region and use these to weight the first hyper-renormalisation.
+
+3. Calculate the distances of all points in the region from the estimated ellipse using an iterative procedure for each point. Weight the k = 3 k-means clustering of these distances by their intensity values of the pixels.
+
+4. Use weighted hyper-renormalisation to fit an ellipse to the pixels between the lowest and highest distance clusters of the k = 3 k-means clustering.
+
 11/01/2018
 ***
 
