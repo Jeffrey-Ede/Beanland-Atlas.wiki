@@ -1,3 +1,8 @@
+13/01/2018
+***
+
+Most of the day has been spent sleeping. Nevertheless, I have implemented a better minimum point-to-ellipse distance calculator and now negate distances to points inside the ellipse.
+
 12/01/2018
 ***
 
