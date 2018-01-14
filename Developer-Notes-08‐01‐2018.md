@@ -1,7 +1,7 @@
 14/01/2018
 ***
 
-The ellipse fitting functionality has now all been written and is awaiting testing. I just finished writing the initial ellipse parameter estimation by fitting asymmetric triangles to spot's radial intensity profiles and have set up the ellipse fitting call hierarchy. I expect the main issues arising during testing to be to do with communication with the MATLAB engine; many of the ellipse fitting functions are written in MATLAB.
+The ellipse fitting functionality has now all been written and is awaiting testing. I just finished writing the initial ellipse parameter estimation by fitting asymmetric triangles to spot's radial intensity profiles and have set up the ellipse fitting call hierarchy. I expect the main issues arising during testing to be to do with communication with the MATLAB engine: many of the ellipse fitting functions are written in MATLAB.
 
 13/01/2018
 ***
