@@ -1,0 +1,4 @@
+15/01/2018
+***
+
+Today I started writing the affine transformations needed to ensure that overlapping spot dynamical diffraction effect patterns are aligned. This is necessary as the stigmatism may differ slightly between successive images. Once that is done, I will move on to using the fact that diffraction pattern spots are distributed symmetrically about pattern centers to deduce the distortion field affecting the images. To do so will require accurate information about the positions of the spot centres; something that can be ascertained from how well they are profiled by the estimated dynamical diffraction effect decoupled profile.
