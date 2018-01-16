@@ -1,3 +1,8 @@
+16/01/2018
+***
+
+Today I continued writing functionality to extract the relative positions of the dynamical diffraction effect decoupled Bragg enveloped. I have decided that the best way is to take ratios of the smaller intensity to the highest and use the fact that, at the mirror line between the overlapping spot's dynamical diffraction effect decoupled Bragg envelopes, the ratio of the intensities is expected to be 1.0. I haven't decided whether or not it is best to perform a trust-region fit using entire ratio spectrums or to use a weighted sum of squared differences decomposition yet: the sum of squared differences decomposition is certainly more straightforward; however, I worry that it is excessively susceptible to noise. Both methods have the problem that in the case of little overlap, the envelope shift may go off the edge of the overlap region and there be no information about it. That's not too difficult to adjust for though: I can just set those equation's weights to zero rather than reconstruct the equation system. 
+
 15/01/2018
 ***
 
