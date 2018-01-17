@@ -1,3 +1,16 @@
+17/01/2017
+***
+
+I've now written a MATLAB script to detect 2mm symmetry where spots overlap by minimising the sum of squared differences of ratios of dynamical diffraction effect decoupled Bragg envelope ratios reflected in the mirror lines from unity. The idea is to use the position of the 2mm symmetry centers to infer the positions of the spots. I'm using a spline interpolation to get the pixels in the mirror as the interpolation method needs to be able to cope with the high gradiation between pixels and will finish that off tomorrow. 
+
+The distortion effects make it impossible to fully align the images using template matching procedures as the distortions change the positions of the spots. In extreme cases this can lead to discrepancies between the calculated relative positions of overlapping spots that are as high as 5 px. This means that the resolution gain as a result of the corrections will be absolutely spectacular. It does not matter whether the spots are affected by a sloping dynamical diffraction effect decoupled Bragg profile or not: in the event of a top hat envelope, they can just be aligned using standard template matching techniques. Indeed, I'm considering using standard template matching techniques on the overlapping regions of the spots and then performing refinements using the 2mm overlap symmetry maximisation approach: it could considerably reduce the computational resources need to perform what is currently a very computationally intensive procedure.
+
+Other notes:
+
+* I may not need to perform the hyper-renormalisations: The diffraction sphere curvature field will be distinct from the other distortions and I suspect that there will be more than enough degrees of freedom available to decouple it. However, I can't be sure until I figure out how many degrees of freedom I need to spend to correct the aberrations. It may be worth performing the hyper-renomalisations simply to free up another few degrees of freedom for aberration corrections. 
+
+* I can use the Navier-Stokes equations when preprocessing the data to remove noise spikes. I can use differences of Gaussians (or any other sensible procedure) to identify pixels that are significantly decoupled from their surroundings and then infill these using the Navier-Stokes equations. This won't even be particularly computationally expensive if the regions being infilled are small, which they often are.
+
 16/01/2018
 ***
 
