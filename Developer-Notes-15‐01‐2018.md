@@ -1,3 +1,8 @@
+19/01/2010
+***
+
+This morning and early afternoon were spent writing statistical tests and creating C++-MATLAB interfacing code. I then continued working on the masked Pearson chi-squareds needed to register the overlapping portions of spots. The next step is to profile the outlines of the spots by quantifying overlap amounts various radial extents of the spots.
+
 18/01/2010
 ***
 
