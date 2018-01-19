@@ -1,16 +1,16 @@
-19/01/2010
+19/01/2018
 ***
 
-This morning and early afternoon were spent writing statistical tests and creating C++-MATLAB interfacing code. I then continued working on the masked Pearson chi-squareds needed to register the overlapping portions of spots. The next step is to profile the outlines of the spots by quantifying overlap amounts various radial extents of the spots.
+This morning and early afternoon were spent writing statistical tests and creating C++-MATLAB interfacing code. I then continued working on the masked Pearson chi-squareds needed to register the overlapping portions of spots. The next step is to profile the outlines of the spots by quantifying overlap amounts for various radial extents of the spots.
 
-18/01/2010
+18/01/2018
 ***
 
 Today I performed more extensive fitting of cubic Bezier surfaces of revolution to the dynamical diffraction effect decoupled Bragg profiles. The effect of outliers on sum of squared differences fitting make it difficult to be conclusive; nevertheless, I think the curvature of the profile is only significant near the edges; maybe only in the outer 10% of pixels, if that. The profiles are almost certainly almost completely flat in the inner 70% of the spots. I think it it worth checking experimentally using an amorphous material to know for sure. The profile may be completely flat. Regardless, it is noted that if the spot peripheries do have significantly curved dynamical diffraction effect decoupled envelopes I have devised a procedure that can use this to correct all aberrations (well, up to a very high order) and other effects affecting the images.
 
 Afterwards I moved on to testing the use of a machine learning enhanced feature detector to register the overlapping regions of spots against each other. It's interesting: when it work, it works; when it doesn't, it doesn't. It appears that the overlapping regions are often too thin for the feature extractor to work and the method is therefore unreliable. I think this type of feature extraction will be more useful later when there are larger portions of image to work with. As the feature extraction approach is not reliable, I have switched to a Pearson product moment based registration and I am working on that now.
 
-17/01/2017
+17/01/2018
 ***
 
 I've now written a MATLAB script to detect 2mm symmetry where spots overlap by minimising the sum of squared differences of ratios of dynamical diffraction effect decoupled Bragg envelope ratios reflected in the mirror lines from unity. The idea is to use the position of the 2mm symmetry centers to infer the positions of the spots. I'm using a spline interpolation to get the pixels in the mirror as the interpolation method needs to be able to cope with the high gradiation between pixels and will finish that off tomorrow. 
