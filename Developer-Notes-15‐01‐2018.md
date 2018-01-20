@@ -1,3 +1,8 @@
+20/01/2018
+***
+
+I spent most of the day sleeping. Nevertheless, I wrote a short function that uses the Navier-Stokes equations to interpolate each pixel from its neighbours using a range on the scale of the average feature size in the image (which is estimated from its Fourier transform). The idea is that doing so allows almost noise-free features to be reconstructed without as significant a blurring effect as a Gaussian or similar filter.
+
 19/01/2018
 ***
 
