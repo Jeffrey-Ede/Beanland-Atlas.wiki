@@ -1,3 +1,8 @@
+21/01/2018
+***
+
+Today was spent resting. I also did some minor testing, getting the masked Pearson overlap registration working. Now I just need to add some refinements to get the registration to sub-pixel accuracy. Initially, I was troubled by this as a lack of mask pixels may mean that some elements of the Pearson sea may be missing. However, it has occured to me that I can simply infill the sea using the Navier-Stokes equations and then take a centroid about the maximum.
+
 20/01/2018
 ***
 
